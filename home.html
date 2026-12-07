@@ -1,9 +1,10 @@
- <!DOCTYPE html>
+  <!DOCTYPE html>
     <html> 
         <head>
             <title>
                 Home Page
             </title>
+            <link href="style.css" rel="stylesheet">
             <style>
                 #nav_bar{
                     background-color: mediumpurple;
@@ -12,6 +13,25 @@
                     color: aquamarine;
                     margin-left: 20px;
                     text-decoration: none;
+                }
+                table{
+                    width: 300px;
+                    height: 10px;
+                    background-color: brown;
+                    border-collapse: collapse;
+                }
+                th,td{
+                    padding:10px;
+
+                }
+                th{
+                    background-color: darksalmon;
+                }
+                tr:nth-child(even){
+                    background-color: grey;
+                }
+                tr:hoover{
+                    background-color: lightblue;
                 }
             </style>
         </head>
@@ -23,12 +43,38 @@
                  <a href="login.html">Login</a>
                   <a href="register.html">Register</a>
             </div>
+            <div id="slider">
+                <div id="left_panel">
+                    <img src="image.jpg">
+                </div>
+                <div id="right_panel">
+                    <div id="top"></div>
+                    <div id="bottom"></div>
+                </div>
+               </div>
+               <div class="container">
+               <div class="product">
+                <span>Iphone 17</span>
+                <img src="iphone17.jpg">
+               </div>
+               <div class="product">
+                <span>Iphone 18</span>
+                <img src="iphone18.jpg"></div>
+               <div class="product">
+                 <span>Iphone 16</span>
+                <img src="iphone16.jpg">
+               </div>
+               <div class="product">
+                <span>Iphone 14</span>
+                <img src="iphone14.jpg"> 
+               </div>
+               </div>
             <p><b>These are block elements.</b></p>
             <h2>This is heading2 </h2>
              <h3>This is heading3 </h3>
               <h4>This is heading4 </h4>
                <h5>This is heading5 </h5>
-               <h6 style="background-color: bisque;">SPACE</h6>
+        
                <p><i>This is a paragraph tag.</i></p>
                <div><i>This is division element.</i></div>
                <p><b> These are inline elements.</b></p>
@@ -38,21 +84,47 @@
                   <li>OPPO</li>
                    <li>Vivo</li>
                </ul>
-               <div id="slider">
-                <center><h1>Slider area</h1></center>
-               </div>
-               <div class="product">
-                <span>Iphone 18</span>
-                <img src="iphone.jpg">
-               </div>
-               <div class="product"></div>
-               <div class="product"></div>
-               <div class="product"></div>
                <ol>
                 <li>ab</li>
                 <li>cd</li>
                 <li>ef</li>
                </ol>
+               <table border="1">
+<thead>
+    <tr>
+        <th>First name</th>
+         <th>Last name</th>
+          <th>Email</th>
+           <th>Phone</th>
+    </tr>
+</thead>
+<tbody>
+    <tr>
+        <td>Sita</td>
+         <td>Rijal</td>
+          <td>Sita@123gmail.com</td>
+           <td>976453843</td>
+    </tr>
+     <tr>
+        <td>Ram</td>
+         <td>Budha</td>
+          <td>ram@123gmail.com</td>
+           <td>9766453843</td>
+    </tr>
+     <tr>
+        <td>Geeta</td>
+         <td>Stha</td>
+          <td>gitaa@123gmail.com</td>
+           <td>976483843</td>
+    </tr>
+     <tr>
+        <td>Karan</td>
+         <td>Bantawa</td>
+          <td>rana@123gmail.com</td>
+           <td>976457843</td>
+    </tr>
+</tbody>
+               </table>
                <footer>
                 <center><span>&copy; 2026</span></center>
                </footer>
